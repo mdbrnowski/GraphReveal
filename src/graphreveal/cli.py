@@ -5,7 +5,7 @@ import rich
 import typer
 from rich.prompt import Confirm
 
-from graphreveal import __version__, get_ids, ParsingError, DATABASE_PATH
+from graphreveal import DATABASE_PATH, ParsingError, __version__, get_ids
 from graphreveal.db_creator import create_db
 from graphreveal.translator import translate
 

@@ -8,22 +8,27 @@ def _find_closure(G: ig.Graph) -> ig.Graph:
     edges_to_add = []
     for v in range(n):
         for u in range(v + 1, n):
-            if not G.are_adjacent(u, v):
-                if G.degree(v) + G.degree(u) >= n:
-                    edges_to_add.append((v, u))
+            if not G.are_adjacent(u, v) and G.degree(v) + G.degree(u) >= n:
+                edges_to_add.append((v, u))
 
     while edges_to_add:
         v, u = edges_to_add.pop()
         if not G.are_adjacent(v, u):  # check if edge already exists
             G.add_edges([(v, u)])
             for w in range(n):
-                if w != v and not G.are_adjacent(w, v):
-                    if G.degree(w) + G.degree(v) >= n:
-                        edges_to_add.append((w, v))
+                if (
+                    w != v
+                    and not G.are_adjacent(w, v)
+                    and G.degree(w) + G.degree(v) >= n
+                ):
+                    edges_to_add.append((w, v))
             for w in range(n):
-                if w != u and not G.are_adjacent(w, u):
-                    if G.degree(w) + G.degree(u) >= n:
-                        edges_to_add.append((w, u))
+                if (
+                    w != u
+                    and not G.are_adjacent(w, u)
+                    and G.degree(w) + G.degree(u) >= n
+                ):
+                    edges_to_add.append((w, u))
 
     return G
 

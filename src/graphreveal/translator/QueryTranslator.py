@@ -1,3 +1,4 @@
+# ruff: noqa: N999
 from graphreveal.translator import QueryParser, QueryParserVisitor
 
 BOOL_PROPERTY_MAP = {

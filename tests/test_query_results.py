@@ -1,4 +1,5 @@
 import pytest
+
 from graphreveal import get_ids
 from graphreveal.translator import translate
 

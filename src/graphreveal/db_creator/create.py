@@ -7,6 +7,7 @@ import networkx as nx
 from rich.progress import track
 
 from graphreveal import DATABASE_PATH
+
 from . import util
 
 

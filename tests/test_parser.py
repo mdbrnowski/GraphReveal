@@ -1,5 +1,5 @@
 import pytest
-from antlr4 import InputStream, CommonTokenStream
+from antlr4 import CommonTokenStream, InputStream
 
 from graphreveal.translator import QueryLexer, QueryParser
 
