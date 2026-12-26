@@ -13,11 +13,12 @@ from . import util
 
 def create_db(max_n):
     os.makedirs(os.path.dirname(DATABASE_PATH), exist_ok=True)
+    if os.path.exists(DATABASE_PATH):
+        os.remove(DATABASE_PATH)
     con = sqlite3.connect(DATABASE_PATH)
     cur = con.cursor()
 
-    cur.execute("DROP TABLE IF EXISTS graphs")
-
+    cur.execute("BEGIN")  # an interrupted run should not leave an empty table
     cur.execute(
         """ CREATE TABLE graphs (
                 id VARCHAR(20) PRIMARY KEY,
