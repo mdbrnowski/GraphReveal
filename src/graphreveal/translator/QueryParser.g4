@@ -22,6 +22,7 @@ andExpr
 
 expr
     : entityProperty       # simpleExpr
+    | parameterProperty    # simpleExpr
     | boolProperty         # simpleExpr
     | NOT expr             # notExpr
     | LPAREN orExpr RPAREN # parenExpr
@@ -41,6 +42,15 @@ entity
     | EDGE
     | BLOCK
     | COMPONENT
+    ;
+
+parameterProperty
+    : parameter op = (EQUAL | NOT_EQUAL | LESS | GREATER | LESS_OR_EQUAL | GREATER_OR_EQUAL) INTEGER # parameterComparison
+    | parameter EQUAL INTEGER RANGE_OPERATOR INTEGER                                                 # parameterRange
+    ;
+
+parameter
+    : GENUS
     ;
 
 boolProperty

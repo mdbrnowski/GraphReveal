@@ -59,6 +59,21 @@ class QueryParserVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by QueryParser#parameterComparison.
+    def visitParameterComparison(self, ctx:QueryParser.ParameterComparisonContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by QueryParser#parameterRange.
+    def visitParameterRange(self, ctx:QueryParser.ParameterRangeContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by QueryParser#parameter.
+    def visitParameter(self, ctx:QueryParser.ParameterContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by QueryParser#boolProperty.
     def visitBoolProperty(self, ctx:QueryParser.BoolPropertyContext):
         return self.visitChildren(ctx)

@@ -17,7 +17,7 @@ DATABASE_COLUMNS = [
     "bipartite",
     "eulerian",
     "hamiltonian",
-    "planar",
+    "genus",
     "blocks",
     "components",
     "degree_max",

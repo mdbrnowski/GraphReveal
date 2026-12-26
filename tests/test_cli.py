@@ -26,9 +26,7 @@ def test_app_count():
 def test_app_sql():
     result = runner.invoke(app, ["to-sql", "5 vertices, planar"])
     assert result.exit_code == 0
-    assert (
-        result.stdout == "SELECT * FROM graphs WHERE vertices = 5 AND planar = TRUE\n"
-    )
+    assert result.stdout == "SELECT * FROM graphs WHERE vertices = 5 AND genus = 0\n"
     assert result.stderr == ""
 
 
