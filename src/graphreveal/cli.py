@@ -89,7 +89,7 @@ def create_database(n: int = 7):
         raise typer.Exit(code=1)
 
 
-@app.command()
+@app.command(hidden=True)
 def to_sql(query: str):
     """
     Translate your query to SQL.
