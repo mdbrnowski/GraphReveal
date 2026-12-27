@@ -8,6 +8,8 @@ Have you ever needed an example of a graph that, e.g., is Hamiltonian, has exact
 
 This package aims to answer some of your questions. You can search through all graphs with some reasonable order (currently 9 is the maximum) using a very simple DSL (*domain-specific language*).
 
+[![GraphReveal demo](https://raw.githubusercontent.com/mdbrnowski/GraphReveal/main/assets/demo.gif)](https://asciinema.org/a/1277229)
+
 ## Installation
 
 Make sure that you have Python in a sufficiently recent version. To install the package using `pip`, you can use the following command:
