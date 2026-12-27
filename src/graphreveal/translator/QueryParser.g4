@@ -51,6 +51,8 @@ parameterProperty
 
 parameter
     : GENUS
+    | MAX_DEGREE
+    | MIN_DEGREE
     ;
 
 boolProperty

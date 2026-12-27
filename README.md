@@ -60,6 +60,8 @@ Command `count` will simply output the number of specified graphs.
 **Parameters**: name first, e.g., `genus = 1`, `genus != 1`, `genus > 1`, `genus = 0..1`.
 
 * `genus`
+* `max degree` (alternative: `maximum degree`)
+* `min degree` (alternative: `minimum degree`)
 
 **Yes/no properties**: name only, e.g., `connected`.
 

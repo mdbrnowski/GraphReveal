@@ -24,6 +24,8 @@ NUM_ENTITY_PROPERTY_MAP = {
 
 PARAMETER_MAP = {
     QueryParser.GENUS: "genus",
+    QueryParser.MAX_DEGREE: "degree_max",
+    QueryParser.MIN_DEGREE: "degree_min",
 }
 
 

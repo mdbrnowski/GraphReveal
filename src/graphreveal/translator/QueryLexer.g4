@@ -44,6 +44,8 @@ CUBIC         : 'cubic' | 'trivalent';
 EULERIAN      : 'eulerian' | 'euler';
 GENUS         : 'genus';
 HAMILTONIAN   : 'hamiltonian' | 'hamilton';
+MAX_DEGREE    : 'max degree' | 'maximum degree';
+MIN_DEGREE    : 'min degree' | 'minimum degree';
 NO_ISOLATED_V : 'no isolated vertices' | 'no isolated v' | 'niv';
 PLANAR        : 'planar';
 REGULAR       : 'regular';
