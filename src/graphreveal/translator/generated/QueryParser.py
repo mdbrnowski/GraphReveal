@@ -10,33 +10,34 @@ else:
 
 def serializedATN():
     return [
-        4,1,30,87,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        4,1,34,87,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
         6,2,7,7,7,2,8,7,8,1,0,1,0,1,0,1,1,1,1,1,1,5,1,25,8,1,10,1,12,1,28,
         9,1,1,2,1,2,1,2,5,2,33,8,2,10,2,12,2,36,9,2,1,3,1,3,1,3,1,3,1,3,
         1,3,1,3,1,3,1,3,3,3,47,8,3,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,
         4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,3,4,67,8,4,1,5,1,5,1,6,1,6,1,6,
         1,6,1,6,1,6,1,6,1,6,1,6,1,6,3,6,81,8,6,1,7,1,7,1,8,1,8,1,8,0,0,9,
-        0,2,4,6,8,10,12,14,16,0,3,1,0,15,18,1,0,8,13,2,0,19,24,26,30,89,
-        0,18,1,0,0,0,2,21,1,0,0,0,4,29,1,0,0,0,6,46,1,0,0,0,8,66,1,0,0,0,
-        10,68,1,0,0,0,12,80,1,0,0,0,14,82,1,0,0,0,16,84,1,0,0,0,18,19,3,
-        2,1,0,19,20,5,0,0,1,20,1,1,0,0,0,21,26,3,4,2,0,22,23,5,4,0,0,23,
-        25,3,4,2,0,24,22,1,0,0,0,25,28,1,0,0,0,26,24,1,0,0,0,26,27,1,0,0,
-        0,27,3,1,0,0,0,28,26,1,0,0,0,29,34,3,6,3,0,30,31,5,3,0,0,31,33,3,
-        6,3,0,32,30,1,0,0,0,33,36,1,0,0,0,34,32,1,0,0,0,34,35,1,0,0,0,35,
-        5,1,0,0,0,36,34,1,0,0,0,37,47,3,8,4,0,38,47,3,12,6,0,39,47,3,16,
-        8,0,40,41,5,7,0,0,41,47,3,6,3,0,42,43,5,5,0,0,43,44,3,2,1,0,44,45,
-        5,6,0,0,45,47,1,0,0,0,46,37,1,0,0,0,46,38,1,0,0,0,46,39,1,0,0,0,
-        46,40,1,0,0,0,46,42,1,0,0,0,47,7,1,0,0,0,48,49,5,2,0,0,49,67,3,10,
-        5,0,50,51,5,10,0,0,51,52,5,2,0,0,52,67,3,10,5,0,53,54,5,11,0,0,54,
-        55,5,2,0,0,55,67,3,10,5,0,56,57,5,12,0,0,57,58,5,2,0,0,58,67,3,10,
-        5,0,59,60,5,13,0,0,60,61,5,2,0,0,61,67,3,10,5,0,62,63,5,2,0,0,63,
-        64,5,14,0,0,64,65,5,2,0,0,65,67,3,10,5,0,66,48,1,0,0,0,66,50,1,0,
-        0,0,66,53,1,0,0,0,66,56,1,0,0,0,66,59,1,0,0,0,66,62,1,0,0,0,67,9,
-        1,0,0,0,68,69,7,0,0,0,69,11,1,0,0,0,70,71,3,14,7,0,71,72,7,1,0,0,
-        72,73,5,2,0,0,73,81,1,0,0,0,74,75,3,14,7,0,75,76,5,8,0,0,76,77,5,
-        2,0,0,77,78,5,14,0,0,78,79,5,2,0,0,79,81,1,0,0,0,80,70,1,0,0,0,80,
-        74,1,0,0,0,81,13,1,0,0,0,82,83,5,25,0,0,83,15,1,0,0,0,84,85,7,2,
-        0,0,85,17,1,0,0,0,5,26,34,46,66,80
+        0,2,4,6,8,10,12,14,16,0,4,1,0,15,18,1,0,8,13,3,0,21,21,26,26,28,
+        30,4,0,19,20,22,25,27,27,31,34,89,0,18,1,0,0,0,2,21,1,0,0,0,4,29,
+        1,0,0,0,6,46,1,0,0,0,8,66,1,0,0,0,10,68,1,0,0,0,12,80,1,0,0,0,14,
+        82,1,0,0,0,16,84,1,0,0,0,18,19,3,2,1,0,19,20,5,0,0,1,20,1,1,0,0,
+        0,21,26,3,4,2,0,22,23,5,4,0,0,23,25,3,4,2,0,24,22,1,0,0,0,25,28,
+        1,0,0,0,26,24,1,0,0,0,26,27,1,0,0,0,27,3,1,0,0,0,28,26,1,0,0,0,29,
+        34,3,6,3,0,30,31,5,3,0,0,31,33,3,6,3,0,32,30,1,0,0,0,33,36,1,0,0,
+        0,34,32,1,0,0,0,34,35,1,0,0,0,35,5,1,0,0,0,36,34,1,0,0,0,37,47,3,
+        8,4,0,38,47,3,12,6,0,39,47,3,16,8,0,40,41,5,7,0,0,41,47,3,6,3,0,
+        42,43,5,5,0,0,43,44,3,2,1,0,44,45,5,6,0,0,45,47,1,0,0,0,46,37,1,
+        0,0,0,46,38,1,0,0,0,46,39,1,0,0,0,46,40,1,0,0,0,46,42,1,0,0,0,47,
+        7,1,0,0,0,48,49,5,2,0,0,49,67,3,10,5,0,50,51,5,10,0,0,51,52,5,2,
+        0,0,52,67,3,10,5,0,53,54,5,11,0,0,54,55,5,2,0,0,55,67,3,10,5,0,56,
+        57,5,12,0,0,57,58,5,2,0,0,58,67,3,10,5,0,59,60,5,13,0,0,60,61,5,
+        2,0,0,61,67,3,10,5,0,62,63,5,2,0,0,63,64,5,14,0,0,64,65,5,2,0,0,
+        65,67,3,10,5,0,66,48,1,0,0,0,66,50,1,0,0,0,66,53,1,0,0,0,66,56,1,
+        0,0,0,66,59,1,0,0,0,66,62,1,0,0,0,67,9,1,0,0,0,68,69,7,0,0,0,69,
+        11,1,0,0,0,70,71,3,14,7,0,71,72,7,1,0,0,72,73,5,2,0,0,73,81,1,0,
+        0,0,74,75,3,14,7,0,75,76,5,8,0,0,76,77,5,2,0,0,77,78,5,14,0,0,78,
+        79,5,2,0,0,79,81,1,0,0,0,80,70,1,0,0,0,80,74,1,0,0,0,81,13,1,0,0,
+        0,82,83,7,2,0,0,83,15,1,0,0,0,84,85,7,3,0,0,85,17,1,0,0,0,5,26,34,
+        46,66,80
     ]
 
 class QueryParser ( Parser ):
@@ -53,16 +54,18 @@ class QueryParser ( Parser ):
                      "'|'", "'('", "')'", "<INVALID>", "'='", "'!='", "'<'", 
                      "'>'", "'<='", "'>='", "<INVALID>", "<INVALID>", "<INVALID>", 
                      "<INVALID>", "<INVALID>", "<INVALID>", "'bipartite'", 
-                     "'complete'", "'connected'", "<INVALID>", "<INVALID>", 
-                     "'genus'", "<INVALID>", "<INVALID>", "'planar'", "'regular'", 
-                     "'tree'" ]
+                     "'clique number'", "'complete'", "'connected'", "<INVALID>", 
+                     "<INVALID>", "'genus'", "<INVALID>", "'independence number'", 
+                     "<INVALID>", "<INVALID>", "<INVALID>", "'planar'", 
+                     "'regular'", "'tree'" ]
 
     symbolicNames = [ "<INVALID>", "WHITESPACE", "INTEGER", "AND", "OR", 
                       "LPAREN", "RPAREN", "NOT", "EQUAL", "NOT_EQUAL", "LESS", 
                       "GREATER", "LESS_OR_EQUAL", "GREATER_OR_EQUAL", "RANGE_OPERATOR", 
                       "VERTEX", "EDGE", "BLOCK", "COMPONENT", "ACYCLIC", 
-                      "BIPARTITE", "COMPLETE", "CONNECTED", "CUBIC", "EULERIAN", 
-                      "GENUS", "HAMILTONIAN", "NO_ISOLATED_V", "PLANAR", 
+                      "BIPARTITE", "CLIQUE_NUMBER", "COMPLETE", "CONNECTED", 
+                      "CUBIC", "EULERIAN", "GENUS", "HAMILTONIAN", "INDEPENDENCE_NUMBER", 
+                      "MAX_DEGREE", "MIN_DEGREE", "NO_ISOLATED_V", "PLANAR", 
                       "REGULAR", "TREE" ]
 
     RULE_query = 0
@@ -99,16 +102,20 @@ class QueryParser ( Parser ):
     COMPONENT=18
     ACYCLIC=19
     BIPARTITE=20
-    COMPLETE=21
-    CONNECTED=22
-    CUBIC=23
-    EULERIAN=24
-    GENUS=25
-    HAMILTONIAN=26
-    NO_ISOLATED_V=27
-    PLANAR=28
-    REGULAR=29
-    TREE=30
+    CLIQUE_NUMBER=21
+    COMPLETE=22
+    CONNECTED=23
+    CUBIC=24
+    EULERIAN=25
+    GENUS=26
+    HAMILTONIAN=27
+    INDEPENDENCE_NUMBER=28
+    MAX_DEGREE=29
+    MIN_DEGREE=30
+    NO_ISOLATED_V=31
+    PLANAR=32
+    REGULAR=33
+    TREE=34
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -383,13 +390,13 @@ class QueryParser ( Parser ):
                 self.state = 37
                 self.entityProperty()
                 pass
-            elif token in [25]:
+            elif token in [21, 26, 28, 29, 30]:
                 localctx = QueryParser.SimpleExprContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
                 self.state = 38
                 self.parameterProperty()
                 pass
-            elif token in [19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30]:
+            elif token in [19, 20, 22, 23, 24, 25, 27, 31, 32, 33, 34]:
                 localctx = QueryParser.SimpleExprContext(self, localctx)
                 self.enterOuterAlt(localctx, 3)
                 self.state = 39
@@ -786,8 +793,20 @@ class QueryParser ( Parser ):
             super().__init__(parent, invokingState)
             self.parser = parser
 
+        def CLIQUE_NUMBER(self):
+            return self.getToken(QueryParser.CLIQUE_NUMBER, 0)
+
         def GENUS(self):
             return self.getToken(QueryParser.GENUS, 0)
+
+        def INDEPENDENCE_NUMBER(self):
+            return self.getToken(QueryParser.INDEPENDENCE_NUMBER, 0)
+
+        def MAX_DEGREE(self):
+            return self.getToken(QueryParser.MAX_DEGREE, 0)
+
+        def MIN_DEGREE(self):
+            return self.getToken(QueryParser.MIN_DEGREE, 0)
 
         def getRuleIndex(self):
             return QueryParser.RULE_parameter
@@ -805,10 +824,16 @@ class QueryParser ( Parser ):
 
         localctx = QueryParser.ParameterContext(self, self._ctx, self.state)
         self.enterRule(localctx, 14, self.RULE_parameter)
+        self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
             self.state = 82
-            self.match(QueryParser.GENUS)
+            _la = self._input.LA(1)
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 1948254208) != 0)):
+                self._errHandler.recoverInline(self)
+            else:
+                self._errHandler.reportMatch(self)
+                self.consume()
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -879,7 +904,7 @@ class QueryParser ( Parser ):
             self.enterOuterAlt(localctx, 1)
             self.state = 84
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 2113404928) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 32410959872) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)

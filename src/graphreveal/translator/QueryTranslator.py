@@ -23,7 +23,11 @@ NUM_ENTITY_PROPERTY_MAP = {
 }
 
 PARAMETER_MAP = {
+    QueryParser.CLIQUE_NUMBER: "clique_number",
     QueryParser.GENUS: "genus",
+    QueryParser.INDEPENDENCE_NUMBER: "independence_number",
+    QueryParser.MAX_DEGREE: "degree_max",
+    QueryParser.MIN_DEGREE: "degree_min",
 }
 
 

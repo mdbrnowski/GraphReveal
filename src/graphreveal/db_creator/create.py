@@ -29,6 +29,8 @@ def create_db(max_n):
                 eulerian BOOLEAN NOT NULL,
                 hamiltonian BOOLEAN NOT NULL,
                 genus INT NOT NULL,
+                clique_number INT NOT NULL,
+                independence_number INT NOT NULL,
                 blocks INT NOT NULL,
                 components INT NOT NULL,
                 degree_max INT NOT NULL,
@@ -56,7 +58,7 @@ def create_db(max_n):
         graph_nx = nx.from_graph6_bytes(str.encode(graph_g6))
         graph = ig.Graph.from_networkx(graph_nx)
         cur.execute(
-            "INSERT INTO graphs VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "INSERT INTO graphs VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             [
                 graph_g6,
                 graph.vcount(),
@@ -66,6 +68,8 @@ def create_db(max_n):
                 util.is_eulerian(graph),
                 util.is_hamiltonian(graph),
                 0 if nx.is_planar(graph_nx) else int(high_genus.get(graph_g6, 1)),
+                graph.clique_number(),
+                graph.independence_number(),
                 len(graph.biconnected_components()),
                 len(graph.connected_components()),
                 util.max_degree(graph),
