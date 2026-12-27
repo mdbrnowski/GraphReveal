@@ -10,27 +10,33 @@ else:
 
 def serializedATN():
     return [
-        4,1,27,68,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
-        6,1,0,1,0,1,0,1,1,1,1,1,1,5,1,21,8,1,10,1,12,1,24,9,1,1,2,1,2,1,
-        2,5,2,29,8,2,10,2,12,2,32,9,2,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,3,
-        3,42,8,3,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,
-        1,4,1,4,1,4,1,4,3,4,62,8,4,1,5,1,5,1,6,1,6,1,6,0,0,7,0,2,4,6,8,10,
-        12,0,2,1,0,13,16,1,0,17,27,70,0,14,1,0,0,0,2,17,1,0,0,0,4,25,1,0,
-        0,0,6,41,1,0,0,0,8,61,1,0,0,0,10,63,1,0,0,0,12,65,1,0,0,0,14,15,
-        3,2,1,0,15,16,5,0,0,1,16,1,1,0,0,0,17,22,3,4,2,0,18,19,5,4,0,0,19,
-        21,3,4,2,0,20,18,1,0,0,0,21,24,1,0,0,0,22,20,1,0,0,0,22,23,1,0,0,
-        0,23,3,1,0,0,0,24,22,1,0,0,0,25,30,3,6,3,0,26,27,5,3,0,0,27,29,3,
-        6,3,0,28,26,1,0,0,0,29,32,1,0,0,0,30,28,1,0,0,0,30,31,1,0,0,0,31,
-        5,1,0,0,0,32,30,1,0,0,0,33,42,3,8,4,0,34,42,3,12,6,0,35,36,5,7,0,
-        0,36,42,3,6,3,0,37,38,5,5,0,0,38,39,3,2,1,0,39,40,5,6,0,0,40,42,
-        1,0,0,0,41,33,1,0,0,0,41,34,1,0,0,0,41,35,1,0,0,0,41,37,1,0,0,0,
-        42,7,1,0,0,0,43,44,5,2,0,0,44,62,3,10,5,0,45,46,5,8,0,0,46,47,5,
-        2,0,0,47,62,3,10,5,0,48,49,5,9,0,0,49,50,5,2,0,0,50,62,3,10,5,0,
-        51,52,5,10,0,0,52,53,5,2,0,0,53,62,3,10,5,0,54,55,5,11,0,0,55,56,
-        5,2,0,0,56,62,3,10,5,0,57,58,5,2,0,0,58,59,5,12,0,0,59,60,5,2,0,
-        0,60,62,3,10,5,0,61,43,1,0,0,0,61,45,1,0,0,0,61,48,1,0,0,0,61,51,
-        1,0,0,0,61,54,1,0,0,0,61,57,1,0,0,0,62,9,1,0,0,0,63,64,7,0,0,0,64,
-        11,1,0,0,0,65,66,7,1,0,0,66,13,1,0,0,0,4,22,30,41,61
+        4,1,30,87,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        6,2,7,7,7,2,8,7,8,1,0,1,0,1,0,1,1,1,1,1,1,5,1,25,8,1,10,1,12,1,28,
+        9,1,1,2,1,2,1,2,5,2,33,8,2,10,2,12,2,36,9,2,1,3,1,3,1,3,1,3,1,3,
+        1,3,1,3,1,3,1,3,3,3,47,8,3,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,
+        4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,3,4,67,8,4,1,5,1,5,1,6,1,6,1,6,
+        1,6,1,6,1,6,1,6,1,6,1,6,1,6,3,6,81,8,6,1,7,1,7,1,8,1,8,1,8,0,0,9,
+        0,2,4,6,8,10,12,14,16,0,3,1,0,15,18,1,0,8,13,2,0,19,24,26,30,89,
+        0,18,1,0,0,0,2,21,1,0,0,0,4,29,1,0,0,0,6,46,1,0,0,0,8,66,1,0,0,0,
+        10,68,1,0,0,0,12,80,1,0,0,0,14,82,1,0,0,0,16,84,1,0,0,0,18,19,3,
+        2,1,0,19,20,5,0,0,1,20,1,1,0,0,0,21,26,3,4,2,0,22,23,5,4,0,0,23,
+        25,3,4,2,0,24,22,1,0,0,0,25,28,1,0,0,0,26,24,1,0,0,0,26,27,1,0,0,
+        0,27,3,1,0,0,0,28,26,1,0,0,0,29,34,3,6,3,0,30,31,5,3,0,0,31,33,3,
+        6,3,0,32,30,1,0,0,0,33,36,1,0,0,0,34,32,1,0,0,0,34,35,1,0,0,0,35,
+        5,1,0,0,0,36,34,1,0,0,0,37,47,3,8,4,0,38,47,3,12,6,0,39,47,3,16,
+        8,0,40,41,5,7,0,0,41,47,3,6,3,0,42,43,5,5,0,0,43,44,3,2,1,0,44,45,
+        5,6,0,0,45,47,1,0,0,0,46,37,1,0,0,0,46,38,1,0,0,0,46,39,1,0,0,0,
+        46,40,1,0,0,0,46,42,1,0,0,0,47,7,1,0,0,0,48,49,5,2,0,0,49,67,3,10,
+        5,0,50,51,5,10,0,0,51,52,5,2,0,0,52,67,3,10,5,0,53,54,5,11,0,0,54,
+        55,5,2,0,0,55,67,3,10,5,0,56,57,5,12,0,0,57,58,5,2,0,0,58,67,3,10,
+        5,0,59,60,5,13,0,0,60,61,5,2,0,0,61,67,3,10,5,0,62,63,5,2,0,0,63,
+        64,5,14,0,0,64,65,5,2,0,0,65,67,3,10,5,0,66,48,1,0,0,0,66,50,1,0,
+        0,0,66,53,1,0,0,0,66,56,1,0,0,0,66,59,1,0,0,0,66,62,1,0,0,0,67,9,
+        1,0,0,0,68,69,7,0,0,0,69,11,1,0,0,0,70,71,3,14,7,0,71,72,7,1,0,0,
+        72,73,5,2,0,0,73,81,1,0,0,0,74,75,3,14,7,0,75,76,5,8,0,0,76,77,5,
+        2,0,0,77,78,5,14,0,0,78,79,5,2,0,0,79,81,1,0,0,0,80,70,1,0,0,0,80,
+        74,1,0,0,0,81,13,1,0,0,0,82,83,5,25,0,0,83,15,1,0,0,0,84,85,7,2,
+        0,0,85,17,1,0,0,0,5,26,34,46,66,80
     ]
 
 class QueryParser ( Parser ):
@@ -44,18 +50,20 @@ class QueryParser ( Parser ):
     sharedContextCache = PredictionContextCache()
 
     literalNames = [ "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
-                     "'|'", "'('", "')'", "<INVALID>", "'<'", "'>'", "'<='", 
-                     "'>='", "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
-                     "<INVALID>", "<INVALID>", "'bipartite'", "'complete'", 
-                     "'connected'", "<INVALID>", "<INVALID>", "<INVALID>", 
-                     "<INVALID>", "'planar'", "'regular'", "'tree'" ]
+                     "'|'", "'('", "')'", "<INVALID>", "'='", "'!='", "'<'", 
+                     "'>'", "'<='", "'>='", "<INVALID>", "<INVALID>", "<INVALID>", 
+                     "<INVALID>", "<INVALID>", "<INVALID>", "'bipartite'", 
+                     "'complete'", "'connected'", "<INVALID>", "<INVALID>", 
+                     "'genus'", "<INVALID>", "<INVALID>", "'planar'", "'regular'", 
+                     "'tree'" ]
 
     symbolicNames = [ "<INVALID>", "WHITESPACE", "INTEGER", "AND", "OR", 
-                      "LPAREN", "RPAREN", "NOT", "LESS", "GREATER", "LESS_OR_EQUAL", 
-                      "GREATER_OR_EQUAL", "RANGE_OPERATOR", "VERTEX", "EDGE", 
-                      "BLOCK", "COMPONENT", "ACYCLIC", "BIPARTITE", "COMPLETE", 
-                      "CONNECTED", "CUBIC", "EULERIAN", "HAMILTONIAN", "NO_ISOLATED_V", 
-                      "PLANAR", "REGULAR", "TREE" ]
+                      "LPAREN", "RPAREN", "NOT", "EQUAL", "NOT_EQUAL", "LESS", 
+                      "GREATER", "LESS_OR_EQUAL", "GREATER_OR_EQUAL", "RANGE_OPERATOR", 
+                      "VERTEX", "EDGE", "BLOCK", "COMPONENT", "ACYCLIC", 
+                      "BIPARTITE", "COMPLETE", "CONNECTED", "CUBIC", "EULERIAN", 
+                      "GENUS", "HAMILTONIAN", "NO_ISOLATED_V", "PLANAR", 
+                      "REGULAR", "TREE" ]
 
     RULE_query = 0
     RULE_orExpr = 1
@@ -63,10 +71,12 @@ class QueryParser ( Parser ):
     RULE_expr = 3
     RULE_entityProperty = 4
     RULE_entity = 5
-    RULE_boolProperty = 6
+    RULE_parameterProperty = 6
+    RULE_parameter = 7
+    RULE_boolProperty = 8
 
     ruleNames =  [ "query", "orExpr", "andExpr", "expr", "entityProperty", 
-                   "entity", "boolProperty" ]
+                   "entity", "parameterProperty", "parameter", "boolProperty" ]
 
     EOF = Token.EOF
     WHITESPACE=1
@@ -76,26 +86,29 @@ class QueryParser ( Parser ):
     LPAREN=5
     RPAREN=6
     NOT=7
-    LESS=8
-    GREATER=9
-    LESS_OR_EQUAL=10
-    GREATER_OR_EQUAL=11
-    RANGE_OPERATOR=12
-    VERTEX=13
-    EDGE=14
-    BLOCK=15
-    COMPONENT=16
-    ACYCLIC=17
-    BIPARTITE=18
-    COMPLETE=19
-    CONNECTED=20
-    CUBIC=21
-    EULERIAN=22
-    HAMILTONIAN=23
-    NO_ISOLATED_V=24
-    PLANAR=25
-    REGULAR=26
-    TREE=27
+    EQUAL=8
+    NOT_EQUAL=9
+    LESS=10
+    GREATER=11
+    LESS_OR_EQUAL=12
+    GREATER_OR_EQUAL=13
+    RANGE_OPERATOR=14
+    VERTEX=15
+    EDGE=16
+    BLOCK=17
+    COMPONENT=18
+    ACYCLIC=19
+    BIPARTITE=20
+    COMPLETE=21
+    CONNECTED=22
+    CUBIC=23
+    EULERIAN=24
+    GENUS=25
+    HAMILTONIAN=26
+    NO_ISOLATED_V=27
+    PLANAR=28
+    REGULAR=29
+    TREE=30
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -138,9 +151,9 @@ class QueryParser ( Parser ):
         self.enterRule(localctx, 0, self.RULE_query)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 14
+            self.state = 18
             self.orExpr()
-            self.state = 15
+            self.state = 19
             self.match(QueryParser.EOF)
         except RecognitionException as re:
             localctx.exception = re
@@ -190,17 +203,17 @@ class QueryParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 17
+            self.state = 21
             self.andExpr()
-            self.state = 22
+            self.state = 26
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==4:
-                self.state = 18
+                self.state = 22
                 self.match(QueryParser.OR)
-                self.state = 19
+                self.state = 23
                 self.andExpr()
-                self.state = 24
+                self.state = 28
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -252,17 +265,17 @@ class QueryParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 25
+            self.state = 29
             self.expr()
-            self.state = 30
+            self.state = 34
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==3:
-                self.state = 26
+                self.state = 30
                 self.match(QueryParser.AND)
-                self.state = 27
+                self.state = 31
                 self.expr()
-                self.state = 32
+                self.state = 36
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -300,6 +313,9 @@ class QueryParser ( Parser ):
 
         def entityProperty(self):
             return self.getTypedRuleContext(QueryParser.EntityPropertyContext,0)
+
+        def parameterProperty(self):
+            return self.getTypedRuleContext(QueryParser.ParameterPropertyContext,0)
 
         def boolProperty(self):
             return self.getTypedRuleContext(QueryParser.BoolPropertyContext,0)
@@ -358,37 +374,43 @@ class QueryParser ( Parser ):
         localctx = QueryParser.ExprContext(self, self._ctx, self.state)
         self.enterRule(localctx, 6, self.RULE_expr)
         try:
-            self.state = 41
+            self.state = 46
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [2, 8, 9, 10, 11]:
+            if token in [2, 10, 11, 12, 13]:
                 localctx = QueryParser.SimpleExprContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 33
+                self.state = 37
                 self.entityProperty()
                 pass
-            elif token in [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]:
+            elif token in [25]:
                 localctx = QueryParser.SimpleExprContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
-                self.state = 34
+                self.state = 38
+                self.parameterProperty()
+                pass
+            elif token in [19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30]:
+                localctx = QueryParser.SimpleExprContext(self, localctx)
+                self.enterOuterAlt(localctx, 3)
+                self.state = 39
                 self.boolProperty()
                 pass
             elif token in [7]:
                 localctx = QueryParser.NotExprContext(self, localctx)
-                self.enterOuterAlt(localctx, 3)
-                self.state = 35
+                self.enterOuterAlt(localctx, 4)
+                self.state = 40
                 self.match(QueryParser.NOT)
-                self.state = 36
+                self.state = 41
                 self.expr()
                 pass
             elif token in [5]:
                 localctx = QueryParser.ParenExprContext(self, localctx)
-                self.enterOuterAlt(localctx, 4)
-                self.state = 37
+                self.enterOuterAlt(localctx, 5)
+                self.state = 42
                 self.match(QueryParser.LPAREN)
-                self.state = 38
+                self.state = 43
                 self.orExpr()
-                self.state = 39
+                self.state = 44
                 self.match(QueryParser.RPAREN)
                 pass
             else:
@@ -497,72 +519,72 @@ class QueryParser ( Parser ):
         localctx = QueryParser.EntityPropertyContext(self, self._ctx, self.state)
         self.enterRule(localctx, 8, self.RULE_entityProperty)
         try:
-            self.state = 61
+            self.state = 66
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,3,self._ctx)
             if la_ == 1:
                 localctx = QueryParser.NumEntityPropertyContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 43
+                self.state = 48
                 self.match(QueryParser.INTEGER)
-                self.state = 44
+                self.state = 49
                 self.entity()
                 pass
 
             elif la_ == 2:
                 localctx = QueryParser.HalfOpenRangeContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
-                self.state = 45
+                self.state = 50
                 localctx.op = self.match(QueryParser.LESS)
-                self.state = 46
+                self.state = 51
                 self.match(QueryParser.INTEGER)
-                self.state = 47
+                self.state = 52
                 self.entity()
                 pass
 
             elif la_ == 3:
                 localctx = QueryParser.HalfOpenRangeContext(self, localctx)
                 self.enterOuterAlt(localctx, 3)
-                self.state = 48
+                self.state = 53
                 localctx.op = self.match(QueryParser.GREATER)
-                self.state = 49
+                self.state = 54
                 self.match(QueryParser.INTEGER)
-                self.state = 50
+                self.state = 55
                 self.entity()
                 pass
 
             elif la_ == 4:
                 localctx = QueryParser.HalfOpenRangeContext(self, localctx)
                 self.enterOuterAlt(localctx, 4)
-                self.state = 51
+                self.state = 56
                 localctx.op = self.match(QueryParser.LESS_OR_EQUAL)
-                self.state = 52
+                self.state = 57
                 self.match(QueryParser.INTEGER)
-                self.state = 53
+                self.state = 58
                 self.entity()
                 pass
 
             elif la_ == 5:
                 localctx = QueryParser.HalfOpenRangeContext(self, localctx)
                 self.enterOuterAlt(localctx, 5)
-                self.state = 54
+                self.state = 59
                 localctx.op = self.match(QueryParser.GREATER_OR_EQUAL)
-                self.state = 55
+                self.state = 60
                 self.match(QueryParser.INTEGER)
-                self.state = 56
+                self.state = 61
                 self.entity()
                 pass
 
             elif la_ == 6:
                 localctx = QueryParser.ClosedRangeContext(self, localctx)
                 self.enterOuterAlt(localctx, 6)
-                self.state = 57
+                self.state = 62
                 self.match(QueryParser.INTEGER)
-                self.state = 58
+                self.state = 63
                 self.match(QueryParser.RANGE_OPERATOR)
-                self.state = 59
+                self.state = 64
                 self.match(QueryParser.INTEGER)
-                self.state = 60
+                self.state = 65
                 self.entity()
                 pass
 
@@ -614,13 +636,179 @@ class QueryParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 63
+            self.state = 68
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 122880) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 491520) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)
                 self.consume()
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class ParameterPropertyContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+
+        def getRuleIndex(self):
+            return QueryParser.RULE_parameterProperty
+
+     
+        def copyFrom(self, ctx:ParserRuleContext):
+            super().copyFrom(ctx)
+
+
+
+    class ParameterComparisonContext(ParameterPropertyContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a QueryParser.ParameterPropertyContext
+            super().__init__(parser)
+            self.op = None # Token
+            self.copyFrom(ctx)
+
+        def parameter(self):
+            return self.getTypedRuleContext(QueryParser.ParameterContext,0)
+
+        def INTEGER(self):
+            return self.getToken(QueryParser.INTEGER, 0)
+        def EQUAL(self):
+            return self.getToken(QueryParser.EQUAL, 0)
+        def NOT_EQUAL(self):
+            return self.getToken(QueryParser.NOT_EQUAL, 0)
+        def LESS(self):
+            return self.getToken(QueryParser.LESS, 0)
+        def GREATER(self):
+            return self.getToken(QueryParser.GREATER, 0)
+        def LESS_OR_EQUAL(self):
+            return self.getToken(QueryParser.LESS_OR_EQUAL, 0)
+        def GREATER_OR_EQUAL(self):
+            return self.getToken(QueryParser.GREATER_OR_EQUAL, 0)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParameterComparison" ):
+                return visitor.visitParameterComparison(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+    class ParameterRangeContext(ParameterPropertyContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a QueryParser.ParameterPropertyContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+        def parameter(self):
+            return self.getTypedRuleContext(QueryParser.ParameterContext,0)
+
+        def EQUAL(self):
+            return self.getToken(QueryParser.EQUAL, 0)
+        def INTEGER(self, i:int=None):
+            if i is None:
+                return self.getTokens(QueryParser.INTEGER)
+            else:
+                return self.getToken(QueryParser.INTEGER, i)
+        def RANGE_OPERATOR(self):
+            return self.getToken(QueryParser.RANGE_OPERATOR, 0)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParameterRange" ):
+                return visitor.visitParameterRange(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+    def parameterProperty(self):
+
+        localctx = QueryParser.ParameterPropertyContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 12, self.RULE_parameterProperty)
+        self._la = 0 # Token type
+        try:
+            self.state = 80
+            self._errHandler.sync(self)
+            la_ = self._interp.adaptivePredict(self._input,4,self._ctx)
+            if la_ == 1:
+                localctx = QueryParser.ParameterComparisonContext(self, localctx)
+                self.enterOuterAlt(localctx, 1)
+                self.state = 70
+                self.parameter()
+                self.state = 71
+                localctx.op = self._input.LT(1)
+                _la = self._input.LA(1)
+                if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 16128) != 0)):
+                    localctx.op = self._errHandler.recoverInline(self)
+                else:
+                    self._errHandler.reportMatch(self)
+                    self.consume()
+                self.state = 72
+                self.match(QueryParser.INTEGER)
+                pass
+
+            elif la_ == 2:
+                localctx = QueryParser.ParameterRangeContext(self, localctx)
+                self.enterOuterAlt(localctx, 2)
+                self.state = 74
+                self.parameter()
+                self.state = 75
+                self.match(QueryParser.EQUAL)
+                self.state = 76
+                self.match(QueryParser.INTEGER)
+                self.state = 77
+                self.match(QueryParser.RANGE_OPERATOR)
+                self.state = 78
+                self.match(QueryParser.INTEGER)
+                pass
+
+
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class ParameterContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def GENUS(self):
+            return self.getToken(QueryParser.GENUS, 0)
+
+        def getRuleIndex(self):
+            return QueryParser.RULE_parameter
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParameter" ):
+                return visitor.visitParameter(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def parameter(self):
+
+        localctx = QueryParser.ParameterContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 14, self.RULE_parameter)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 82
+            self.match(QueryParser.GENUS)
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -685,13 +873,13 @@ class QueryParser ( Parser ):
     def boolProperty(self):
 
         localctx = QueryParser.BoolPropertyContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 12, self.RULE_boolProperty)
+        self.enterRule(localctx, 16, self.RULE_boolProperty)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 65
+            self.state = 84
             _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 268304384) != 0)):
+            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 2113404928) != 0)):
                 self._errHandler.recoverInline(self)
             else:
                 self._errHandler.reportMatch(self)

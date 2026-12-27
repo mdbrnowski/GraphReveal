@@ -13,11 +13,12 @@ from . import util
 
 def create_db(max_n):
     os.makedirs(os.path.dirname(DATABASE_PATH), exist_ok=True)
+    if os.path.exists(DATABASE_PATH):
+        os.remove(DATABASE_PATH)
     con = sqlite3.connect(DATABASE_PATH)
     cur = con.cursor()
 
-    cur.execute("DROP TABLE IF EXISTS graphs")
-
+    cur.execute("BEGIN")  # an interrupted run should not leave an empty table
     cur.execute(
         """ CREATE TABLE graphs (
                 id VARCHAR(20) PRIMARY KEY,
@@ -27,7 +28,7 @@ def create_db(max_n):
                 bipartite BOOLEAN NOT NULL,
                 eulerian BOOLEAN NOT NULL,
                 hamiltonian BOOLEAN NOT NULL,
-                planar BOOLEAN NOT NULL,
+                genus INT NOT NULL,
                 blocks INT NOT NULL,
                 components INT NOT NULL,
                 degree_max INT NOT NULL,
@@ -46,6 +47,11 @@ def create_db(max_n):
         ).open(encoding="utf-8") as f:
             all_graphs += f.read().strip().split("\n")
 
+    # genera of the nonplanar graphs, unless equal to 1 (found by an exhaustive search)
+    data = importlib.resources.files("graphreveal") / "db_creator" / "data"
+    lines = (data / "high_genus.txt").read_text(encoding="utf-8").splitlines()
+    high_genus = dict(line.split() for line in lines)
+
     for graph_g6 in track(all_graphs, description="Creating the database"):
         graph_nx = nx.from_graph6_bytes(str.encode(graph_g6))
         graph = ig.Graph.from_networkx(graph_nx)
@@ -59,7 +65,7 @@ def create_db(max_n):
                 graph.is_bipartite(),
                 util.is_eulerian(graph),
                 util.is_hamiltonian(graph),
-                nx.is_planar(graph_nx),
+                0 if nx.is_planar(graph_nx) else int(high_genus.get(graph_g6, 1)),
                 len(graph.biconnected_components()),
                 len(graph.connected_components()),
                 util.max_degree(graph),

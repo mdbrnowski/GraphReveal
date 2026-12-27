@@ -46,10 +46,19 @@ Command `count` will simply output the number of specified graphs.
 
 ### List of available properties
 
-* [N] `vertices` (alternatives: `verts`,`V`, `nodes`)
-* [N] `edges` (alternative: `E`)
-* [N] `blocks` (alternative: `biconnected components`)
-* [N] `components` (alternative: `C`)
+**Counts**: number first, e.g., `5 vertices`, `>= 2 edges`, `3..4 blocks`.
+
+* `vertices` (alternatives: `verts`, `V`, `nodes`)
+* `edges` (alternative: `E`)
+* `blocks` (alternative: `biconnected components`)
+* `components` (alternative: `C`)
+
+**Parameters**: name first, e.g., `genus = 1`, `genus != 1`, `genus > 1`, `genus = 0..1`.
+
+* `genus`
+
+**Yes/no properties**: name only, e.g., `connected`.
+
 * `acyclic` (alternative: `forest`)
 * `bipartite`
 * `complete`
@@ -62,7 +71,6 @@ Command `count` will simply output the number of specified graphs.
 * `regular`
 * `tree`
 
-As [N], you can use a simple number or range (e.g., `3-4`, `3..4`, `< 5`, `>= 2`).
 You can also negate any property using `!` or `not`.
 Use `|` for alternatives (disjunction) and parentheses `()` for grouping.
 Conjunction (`,` or `;`) binds tighter than `|`.

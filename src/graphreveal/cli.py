@@ -1,5 +1,5 @@
 import os
-from sqlite3 import OperationalError
+from sqlite3 import DatabaseError
 
 import rich
 import typer
@@ -44,7 +44,7 @@ def search(query: str):
     except ParsingError as e:
         _print_parsing_error(query, e)
         raise typer.Exit(code=2)
-    except OperationalError as e:
+    except DatabaseError as e:
         rich.print("[bold red]Error:", str(e) + ".")
         rich.print(
             "Try to create the database first. Run `[cyan]graphreveal create-database[/cyan]`."
@@ -63,7 +63,7 @@ def count(query: str):
     except ParsingError as e:
         _print_parsing_error(query, e)
         raise typer.Exit(code=2)
-    except OperationalError as e:
+    except DatabaseError as e:
         rich.print("[bold red]Error:", str(e) + ".")
         rich.print(
             "Try to create the database first. Run `[cyan]graphreveal create-database[/cyan]`."
@@ -84,7 +84,7 @@ def create_database(n: int = 7):
             "Are you sure you want to overwrite the database?"
         ):
             create_db(n)
-    except OperationalError as e:
+    except (DatabaseError, OSError) as e:
         rich.print("[bold red]Error:", str(e) + ".")
         raise typer.Exit(code=1)
 

@@ -10,7 +10,7 @@ BOOL_PROPERTY_MAP = {
     QueryParser.EULERIAN: "eulerian = TRUE",
     QueryParser.HAMILTONIAN: "hamiltonian = TRUE",
     QueryParser.NO_ISOLATED_V: "degree_min > 0",
-    QueryParser.PLANAR: "planar = TRUE",
+    QueryParser.PLANAR: "genus = 0",
     QueryParser.REGULAR: "degree_max = degree_min",
     QueryParser.TREE: "acyclic = TRUE AND components = 1",
 }
@@ -20,6 +20,10 @@ NUM_ENTITY_PROPERTY_MAP = {
     QueryParser.EDGE: "edges",
     QueryParser.BLOCK: "blocks",
     QueryParser.COMPONENT: "components",
+}
+
+PARAMETER_MAP = {
+    QueryParser.GENUS: "genus",
 }
 
 
@@ -68,6 +72,16 @@ class QueryTranslator(QueryParserVisitor):
 
     def visitEntity(self, ctx: QueryParser.EntityContext):
         return ctx.getChild(0).symbol.type
+
+    def visitParameterComparison(self, ctx: QueryParser.ParameterComparisonContext):
+        return f"{self.visit(ctx.parameter())} {ctx.op.text} {ctx.INTEGER()}"
+
+    def visitParameterRange(self, ctx: QueryParser.ParameterRangeContext):
+        num_1, num_2 = ctx.INTEGER()
+        return f"{self.visit(ctx.parameter())} BETWEEN {num_1} AND {num_2}"
+
+    def visitParameter(self, ctx: QueryParser.ParameterContext):
+        return PARAMETER_MAP[ctx.getChild(0).symbol.type]
 
     def visitBoolProperty(self, ctx: QueryParser.BoolPropertyContext):
         return BOOL_PROPERTY_MAP[ctx.getChild(0).symbol.type]

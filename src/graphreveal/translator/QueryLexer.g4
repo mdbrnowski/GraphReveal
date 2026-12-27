@@ -18,6 +18,8 @@ RPAREN : ')';
 
 NOT: 'not' | '!';
 
+EQUAL            : '=';
+NOT_EQUAL        : '!=';
 LESS             : '<';
 GREATER          : '>';
 LESS_OR_EQUAL    : '<=';
@@ -40,6 +42,7 @@ COMPLETE      : 'complete';
 CONNECTED     : 'connected';
 CUBIC         : 'cubic' | 'trivalent';
 EULERIAN      : 'eulerian' | 'euler';
+GENUS         : 'genus';
 HAMILTONIAN   : 'hamiltonian' | 'hamilton';
 NO_ISOLATED_V : 'no isolated vertices' | 'no isolated v' | 'niv';
 PLANAR        : 'planar';
