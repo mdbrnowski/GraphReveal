@@ -4,7 +4,7 @@ from contextlib import closing
 
 from platformdirs import user_data_dir
 
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 
 DATABASE_PATH = os.path.join(
     user_data_dir(appname="graphreveal", appauthor="graphreveal"), "graphs.db"
