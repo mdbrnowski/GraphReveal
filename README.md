@@ -8,7 +8,9 @@ Have you ever needed an example of a graph that, e.g., is Hamiltonian, has exact
 
 This package aims to answer some of your questions. You can search through all graphs with some reasonable order (currently 9 is the maximum) using a very simple DSL (*domain-specific language*).
 
-[![GraphReveal demo](https://raw.githubusercontent.com/mdbrnowski/GraphReveal/main/assets/demo.gif)](https://asciinema.org/a/1277229)
+<p align="center">
+  <a href="https://asciinema.org/a/1277229"><img src="https://raw.githubusercontent.com/mdbrnowski/GraphReveal/main/assets/demo.gif" alt="GraphReveal demo" width="680"></a>
+</p>
 
 ## Installation
 
