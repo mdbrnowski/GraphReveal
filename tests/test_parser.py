@@ -27,6 +27,7 @@ from graphreveal.translator import QueryLexer, QueryParser
         "genus = 1, genus!=2, !genus <= 1",
         "genus=0..1 | genus >1",
         "min degree = 2, maximum degree <= 4 | minimum degree=1..2, max degree>3",
+        "clique number<=2, independence number = 2..3",
         "5 vertices, connected | 3 vertices, tree",
         "(planar | acyclic), connected",
         "(5 vertices | 6 vertices), connected",

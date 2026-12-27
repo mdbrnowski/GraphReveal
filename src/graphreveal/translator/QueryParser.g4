@@ -50,7 +50,9 @@ parameterProperty
     ;
 
 parameter
-    : GENUS
+    : CLIQUE_NUMBER
+    | GENUS
+    | INDEPENDENCE_NUMBER
     | MAX_DEGREE
     | MIN_DEGREE
     ;

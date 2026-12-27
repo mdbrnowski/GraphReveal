@@ -59,7 +59,9 @@ Command `count` will simply output the number of specified graphs.
 
 **Parameters**: name first, e.g., `genus = 1`, `genus != 1`, `genus > 1`, `genus = 0..1`.
 
+* `clique number`
 * `genus`
+* `independence number`
 * `max degree` (alternative: `maximum degree`)
 * `min degree` (alternative: `minimum degree`)
 

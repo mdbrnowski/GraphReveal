@@ -18,6 +18,8 @@ DATABASE_COLUMNS = [
     "eulerian",
     "hamiltonian",
     "genus",
+    "clique_number",
+    "independence_number",
     "blocks",
     "components",
     "degree_max",
